@@ -2,9 +2,6 @@
 
 An AI-powered career intelligence platform that analyzes resumes against job descriptions to generate match scores, identify skill gaps, and provide personalized interview questions and preparation plans.
 
-## LIVE
-backend:https://rolefit-ai-nzqp.onrender.com
-frontend:https://role-fit-ai-i66v.vercel.app/
 
 ## Key Features
 
